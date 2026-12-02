@@ -1,0 +1,15 @@
+{
+  "note": "B?t l?t ngang v?i x?c su?t 0,5 tr?n c?ng t?p ?nh ?? ki?m tra kh? n?ng ph?t hi?n v?t th? ? hai ph?a ???ng.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,13 @@
+{
+  "note": "Gi?m ?nh CARLA ban ng?y t? 200 xu?ng 100 ?? ki?m tra li?u t? l? ?nh th?t cao h?n c? gi?m ?nh h??ng c?a kh?c bi?t mi?n.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

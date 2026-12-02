@@ -1,0 +1,80 @@
+{
+  "name": "mix_day_100",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Gi?m ?nh CARLA ban ng?y t? 200 xu?ng 100 ?? ki?m tra li?u t? l? ?nh th?t cao h?n c? gi?m ?nh h??ng c?a kh?c bi?t mi?n.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 84,
+  "labels": "52f3dc2e46e5",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 7,
+        "fp": 9,
+        "ap50": 35.9,
+        "recall": 28.0,
+        "precision": 43.8
+      },
+      "car": {
+        "support": 106,
+        "tp": 61,
+        "fp": 21,
+        "ap50": 64.3,
+        "recall": 57.5,
+        "precision": 74.4
+      },
+      "all": {
+        "support": 131,
+        "tp": 68,
+        "fp": 30,
+        "ap50": 50.1,
+        "recall": 51.9,
+        "precision": 69.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 96.0,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 2,
+        "ap50": 98.0,
+        "recall": 97.9,
+        "precision": 95.9
+      }
+    }
+  }
+}

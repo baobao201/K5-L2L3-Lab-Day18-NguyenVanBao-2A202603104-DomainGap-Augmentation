@@ -1,0 +1,16 @@
+{
+  "note": "Th?m mosaic v?i x?c su?t 0,5 l?n c?u h?nh l?t ngang ?? ki?m tra t?c ??ng c?a vi?c gh?p c?nh v? thay ??i k?ch th??c t??ng ??i.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

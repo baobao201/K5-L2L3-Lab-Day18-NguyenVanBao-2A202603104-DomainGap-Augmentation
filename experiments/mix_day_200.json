@@ -1,0 +1,13 @@
+{
+  "note": "Th?m 200 ?nh CARLA ban ng?y v?o 30 ?nh th?t ?? t?ng ?? ?a d?ng v?t th?, v?i gi? thuy?t AP50 tr?n ?nh th?t s? t?ng.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "night": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
